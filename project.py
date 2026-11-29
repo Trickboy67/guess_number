@@ -1,4 +1,6 @@
 from random import randint
+import fractions
+
 
 # Получаем случайное число в диапазоне от 1 до 100.
 number = randint(1, 100)
